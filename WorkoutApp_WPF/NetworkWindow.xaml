@@ -1,0 +1,26 @@
+﻿<Window x:Class="WorkoutApp.NetworkWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Мережа Вправ" Height="350" Width="300" WindowStartupLocation="CenterScreen">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Створіть свою мережу вправ (Суперсет):" FontWeight="Bold" Grid.Row="0" Margin="0,0,0,10"/>
+
+        <ListBox x:Name="lstAllExercises" Grid.Row="1" SelectionMode="Multiple" Margin="0,0,0,10">
+            <ListBoxItem Content="Жим лежачи (Груди)"/>
+            <ListBoxItem Content="Віджимання від підлоги (Груди)"/>
+            <ListBoxItem Content="Підтягування (Спина)"/>
+            <ListBoxItem Content="Тяга штанги (Спина)"/>
+            <ListBoxItem Content="Присідання (Ноги)"/>
+            <ListBoxItem Content="Випади (Ноги)"/>
+            <ListBoxItem Content="Підйом на біцепс (Руки)"/>
+        </ListBox>
+
+        <Button Content="Зберегти Мережу" Grid.Row="2" Padding="10" Background="LightGreen" FontWeight="Bold" Click="SaveNetwork_Click"/>
+    </Grid>
+</Window>
